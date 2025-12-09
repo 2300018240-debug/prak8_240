@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "684744297988",
+    "firebase_url": "https://pmob8-c27e9-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pmob8-c27e9",
+    "storage_bucket": "pmob8-c27e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684744297988:android:a84522746e210c7f5daf51",
+        "android_client_info": {
+          "package_name": "com.Dewa.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0QBZ-jwq9lnoVkYxfGTDrcl3Rtvp1A-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684744297988:android:8706183fa4e7bc535daf51",
+        "android_client_info": {
+          "package_name": "com.aryana.prak7pmob"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0QBZ-jwq9lnoVkYxfGTDrcl3Rtvp1A-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:684744297988:android:6a2fdcb9c24295ce5daf51",
+        "android_client_info": {
+          "package_name": "com.baruna240.prak8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0QBZ-jwq9lnoVkYxfGTDrcl3Rtvp1A-c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
